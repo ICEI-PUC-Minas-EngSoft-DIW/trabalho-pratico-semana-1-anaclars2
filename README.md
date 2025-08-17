@@ -2,17 +2,16 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Ana Clara Freitas da Silva
+Matricula: 858892
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Inspeção de conexão feitos com o navegador](images/dev-tools-network.jpg)
 
 ## Tela de projeto no Replit
 
-`<Coloque aqui o print da tela do projeto no Replit>`
-
+![Inspeção de conexão feitos com o navegador](images/dev-tools-network.jpg)
 
 ## Orientações sobre Linguagem MarkDown
 
@@ -20,4 +19,4 @@ Acesse e leia o [tutorial do GitHub com a sintaxe básica para escrita de texto 
 
 Veja aqui o exemplo de como colocar uma imagem nos locais acima. 
 
-![Brasão PUC Minas](images/brasao_puc.png)
+![Brasão PUC Minas](images/replit.png)
